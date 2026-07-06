@@ -1,0 +1,28 @@
+Entidad 1: Reporte
+
+Campos principales:
+
+ID del reporte
+Título
+Descripción
+Fecha de registro
+Estado
+Categoría
+
+Propósito de la información:
+
+Almacenar la información de cada reporte realizado por la comunidad para facilitar su seguimiento y gestión por parte del equipo de veeduría.
+
+Entidad 2: Usuario	
+
+Campos principales:
+
+ID del usuario
+Nombre
+Correo electrónico
+Rol (ciudadano, veedor o administrador)
+Fecha de registro
+
+Propósito de la información:
+
+Registrar a las personas que utilizan la plataforma, identificar su rol y controlar el acceso a las diferentes funciones del sistema.

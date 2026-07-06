@@ -1,0 +1,8 @@
+El login permite verificar la identidad de un usuario antes de autorizar el acceso a las funciones de una 
+aplicación.
+
+Algunas rutas deben estar protegidas porque contienen información confidencial o permiten realizar acciones
+ que solo deben ejecutar usuarios autorizados.
+
+No se deben exponer públicamente contraseñas, documentos de identidad, direcciones, números de teléfono,
+ correos electrónicos, tokens de acceso, claves de API ni cualquier otro dato sensible de la comunidad.
